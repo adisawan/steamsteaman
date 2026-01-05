@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Komunitas Steam</title>
+    <style>
+        /* Kita gunakan style yang sama agar konsisten */
+        :root {
+            --steam-dark: #171a21;
+            --steam-blue-dark: #1b2838;
+            --steam-text: #c7d5e0;
+            --steam-highlight: #66c0f4;
+        }
+
+        body {
+            background-color: var(--steam-blue-dark);
+            color: var(--steam-text);
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        /* Navigasi */
+        nav {
+            background-color: var(--steam-dark);
+            padding: 20px;
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+
+        nav h1 { margin: 0; color: white; text-transform: uppercase; }
+        nav a { color: #b8b6b4; text-decoration: none; font-weight: bold; }
+        nav a:hover { color: var(--steam-highlight); }
+
+        /* Layout Komunitas */
+        .container {
+            max-width: 940px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .discussion-board {
+            background-color: rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        .post {
+            border-bottom: 1px solid #333;
+            padding: 15px 0;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .post:last-child { border-bottom: none; }
+        
+        .post-title { color: var(--steam-highlight); font-size: 1.1em; }
+        .post-author { color: #888; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h1>STEAM</h1>
+        <a href="index.html">TOKO</a> <a href="komunitas.html" style="color:white;">KOMUNITAS</a> <a href="tentang.html">TENTANG</a>
+        <a href="dukungan.html">DUKUNGAN</a>
+    </nav>
+
+    <div class="container">
+        <h2>Aktivitas Komunitas</h2>
+        <p>Lihat apa yang sedang dibicarakan para pemain.</p>
+
+        <div class="discussion-board">
+            <h3>Diskusi Terbaru</h3>
+            
+            <div class="post">
+                <div>
+                    <div class="post-title">Cara mengalahkan bos terakhir di Elden Ring?</div>
+                    <div class="post-author">oleh GamerSejati123</div>
+                </div>
+                <div>💬 45 Balasan</div>
+            </div>
+
+            <div class="post">
+                <div>
+                    <div class="post-title">Update terbaru bikin game jadi berat, ada solusi?</div>
+                    <div class="post-author">oleh TechSupportGuy</div>
+                </div>
+                <div>💬 12 Balasan</div>
+            </div>
+
+            <div class="post">
+                <div>
+                    <div class="post-title">Mencari teman mabar Dota 2 (Ranked)</div>
+                    <div class="post-author">oleh CarryPlayer</div>
+                </div>
+                <div>💬 8 Balasan</div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

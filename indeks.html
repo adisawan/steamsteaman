@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUPER GAME</title>
+    <style>
+        :root {
+            --steam-dark: #171a21;
+            --steam-blue-dark: #474b50;
+            --steam-text: #c7d5e0;
+            --steam-highlight: #66c0f4;
+            --steam-accent: #a4d007;
+        }
+
+        body {
+            background-color: var(--steam-blue-dark);
+            color: var(--steam-text);
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        nav {
+            background-color: var(--steam-dark);
+            padding: 20px;
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+
+        nav h1 { margin: 0; color: white; text-transform: uppercase; }
+        nav a { color: #b8b6b4; text-decoration: none; font-weight: bold; }
+        nav a:hover { color: var(--steam-highlight); }
+
+        .container {
+            max-width: 940px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .hero {
+            background-color: black;
+            height: 350px;
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid #333;
+        }
+
+        .game-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .game-card {
+            background-color: rgba(0, 0, 0, 0.2);
+            padding: 10px;
+            transition: 0.2s;
+        }
+
+        .game-card:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .price {
+            color: var(--steam-text);
+            float: right;
+        }
+
+        .hero {
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2
+}
+
+.game-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+.game-card {
+    background-color: rgba(0, 0, 0, 0.2);
+    padding: 10px;
+    transition: 0.2s;
+    
+    display: block;
+    text-decoration: none;
+    color: inherit;
+
+.game-card:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: scale(1.02);
+}
+    </style>
+</head>
+<body>
+
+    <nav>
+    <h1>SUPER GAME</h1>
+    <a href="indeks.html">TOKO</a>
+    
+    <a href="komunitas.html">KOMUNITAS</a>
+    
+    <a href="tentang.html">TENTANG</a>
+    
+    <a href="dukungan.html">DUKUNGAN</a>
+</nav>
+
+    <div class="container">
+        <h2>Unggulan & Direkomendasikan</h2>
+        <div class="hero">
+            <h3><img src="332.jpg" alt="clair" class="logo"> </h3>
+        </div>
+
+        <h2>Penawaran Spesial</h2>
+        <div class="game-grid">
+    
+    <a href="detail-fc26.html" class="game-card">
+        <img src="fc26.jpeg" alt="FC26">
+        <div class="card-content">
+            <h4>EA SPORTS FC™ 26</h4>
+            <span class="price">Rp 799.000</span>
+        </div>
+    </a>
+
+    <a href="detail-gtav.html" class="game-card">
+        <img src="GTA.jpeg" alt="GTA V">
+        <div class="card-content">
+            <h4>GRAND THEFT AUTO V</h4>
+            <span class="price">Rp 499.000</span>
+        </div>
+    </a>
+
+    <a href="detail-roblox.html" class="game-card">
+        <img src="RBLX.jpeg" alt="Roblox">
+        <div class="card-content">
+            <h4>ROBLOX</h4>
+            <span class="price">FREE</span>
+        </div>
+    </a>
+
+    <a href="detail-cs2.html" class="game-card">
+        <img src="cs2.jpg" alt="CS2">
+        <div class="card-content">
+            <h4>COUNTER STRIKE 2</h4>
+            <span class="price">FREE</span>
+        </div>
+    </a>
+
+</div>
+
+
+</body>
+</html>
